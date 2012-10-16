@@ -4,11 +4,14 @@
 
 Заметки к лекциям
 ---------
-* Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples)
+* Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples), все [видео на vimeo]()
 
-
-
-
+### Лекция 1.
+* Чудеса условной вероятности
+* Независимость и условная независимость
+* E(X|Y)=E(X), Corr(X,Y)=0, независимость
+* Направленные графы 
+* [Видеозапись 1]()
 
 Ссылки
 -------
