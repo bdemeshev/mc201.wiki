@@ -4,7 +4,7 @@
 
 Заметки к лекциям
 ---------
-* Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples), все [видео на vimeo]()
+* Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples), все [видео на vimeo](https://vimeo.com/album/2113800)
 
 ### Лекция 1.
 * Чудеса условной вероятности
