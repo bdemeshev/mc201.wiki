@@ -4,6 +4,9 @@
 
 Заметки к лекциям
 ---------
+* Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples)
+
+
 
 
 
