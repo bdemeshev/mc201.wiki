@@ -5,7 +5,7 @@
 Заметки к лекциям
 ---------
 * Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples), все [видео на vimeo](https://vimeo.com/album/2113800)
-* Текущий конспект
+* [Текущий конспект](https://github.com/bdemeshev/mc201/raw/master/lecture_notes/mc201_notes.pdf)
 
 ### Лекция 1, 19.10.12
 * Чудеса условной вероятности
