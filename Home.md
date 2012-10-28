@@ -37,3 +37,4 @@
 * Jackman, [Bayesian analysis for the social sciences](http://jackman.stanford.edu/classes/BASS/index.php)
 * Peter Neal, [Computationally Intensive Statistics](http://www.maths.manchester.ac.uk/~pneal/CIS/CIS2007.html) 
 * Теория вероятностей с марковскими цепями, [MAT 135B](http://www.math.ucdavis.edu/~gravner/MAT135B/materials/)
+* Марковские цепи [cos423](http://www.cs.princeton.edu/courses/archive/spring12/cos423/bib/MarkovChains-3.pdf)
