@@ -39,3 +39,7 @@
 * Теория вероятностей с марковскими цепями, [MAT 135B](http://www.math.ucdavis.edu/~gravner/MAT135B/materials/)
 * Марковские цепи [cos423](http://www.cs.princeton.edu/courses/archive/spring12/cos423/bib/MarkovChains-3.pdf)
 * Grinsted, Snell, [Introduction to probability](http://www.dartmouth.edu/~chance/teaching_aids/books_articles/probability_book/book.html)
+
+
+## Лицензия
+Созданные мной для данного курса материалы распространяются по лицензии [Creative Commons Attribution-NonCommercial-ShareAlike](http://creativecommons.org/licenses/by-nc-sa/3.0/deed.ru)
