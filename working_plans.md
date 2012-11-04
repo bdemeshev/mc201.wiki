@@ -6,4 +6,7 @@
 * Сколько занимают симуляции по времени. - И сколько теперь ждать? - Неделю, не меньше
 * Нормально рассказать про E(Y|X)?
 * AIC и BIC
+* [http://bendixcarstensen.com/Bayes/Cph-2012/](http://bendixcarstensen.com/Bayes/Cph-2012/)
+Компьютерные упражнения. Про Лену. 
+* Продолжить цепь, если [она не сошлась](http://stats.stackexchange.com/questions/13387/is-there-a-way-to-continue-a-r-jags-mcmc-chain-that-did-not-converge)
  
