@@ -1,11 +1,17 @@
 Расписание
 ----------
-По **вторникам**, с 18:10 до 21:00. Шаболовка, 3317. Старая титульная [страничка](https://github.com/bdemeshev/mc201/wiki/Home2).
+По **вторникам**, с 18:10 до 21:00. Шаболовка, **3316**. Старая титульная [страничка](https://github.com/bdemeshev/mc201/wiki/Home2).
 
 Заметки к лекциям
 ---------
 * Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples), все [видео на vimeo](https://vimeo.com/album/2113800)
 * [Текущий конспект](https://github.com/bdemeshev/mc201/raw/master/lecture_notes/mc201_notes.pdf)
+
+### Лекция 4, 6.11.12
+* Введение в R
+* R как калькулятор и векторы: [pdf](https://github.com/bdemeshev/pr201/raw/master/sem1_intro_R.pdf) и Rnw
+* Матрицы и таблицы данных в R: pdf и Rnw
+* Написание функций в R: pdf и Rnw
 
 ### Лекция 3, 30.10.12
 * Фотоаппарат нас победил :)
