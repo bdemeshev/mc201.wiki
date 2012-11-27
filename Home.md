@@ -6,7 +6,7 @@
 ---------
 * Страничка [про R](https://github.com/bdemeshev/em301/wiki/R), страничка [про Latex](https://github.com/bdemeshev/pr201/wiki/latex_examples), все [видео на vimeo](https://vimeo.com/album/2113800)
 * [Текущий конспект](https://github.com/bdemeshev/mc201/raw/master/lecture_notes/mc201_notes.pdf)
-* *Прототип* [задачника](https://github.com/bdemeshev/mc201/raw/master/mcmc_problems/mcmc_problems.pdf). Да, [*прототип*]() (с).
+* *Прототип* [задачника](https://github.com/bdemeshev/mc201/raw/master/mcmc_problems/mcmc_problems.pdf). Да, [*прототип*](https://www.youtube.com/watch?v=9O_DJM8VHxc) (с).
 
 ### Лекция 7, 27.11.12
 * Регулярные цепи, условие баланса
