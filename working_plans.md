@@ -9,4 +9,5 @@
 * [http://bendixcarstensen.com/Bayes/Cph-2012/](http://bendixcarstensen.com/Bayes/Cph-2012/)
 Компьютерные упражнения. Про Лену. 
 * Продолжить цепь, если [она не сошлась](http://stats.stackexchange.com/questions/13387/is-there-a-way-to-continue-a-r-jags-mcmc-chain-that-did-not-converge)
+* Преобразовать убогий список от coda в приличный data.frame, [ggmcmc](https://github.com/xfim/ggmcmc)
  
