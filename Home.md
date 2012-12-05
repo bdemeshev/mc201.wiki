@@ -8,6 +8,9 @@
 * [Текущий конспект](https://github.com/bdemeshev/mc201/raw/master/lecture_notes/mc201_notes.pdf)
 * *Прототип* [задачника](https://github.com/bdemeshev/mc201/raw/master/mcmc_problems/mcmc_problems.pdf). Да, [*прототип*](https://www.youtube.com/watch?v=9O_DJM8VHxc) (с).
 
+### Лекция 8, 04.12.12
+* [Генерим забубенистую случайную величину](http://rpubs.com/boris_demeshev/3057)
+
 ### Лекция 7, 27.11.12
 * Регулярные цепи, условие баланса
 * Из условия регулярности следует стационарность распределения
