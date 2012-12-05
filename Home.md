@@ -9,7 +9,7 @@
 * *Прототип* [задачника](https://github.com/bdemeshev/mc201/raw/master/mcmc_problems/mcmc_problems.pdf). Да, [*прототип*](https://www.youtube.com/watch?v=9O_DJM8VHxc) (с).
 
 ### Лекция 8, 04.12.12
-* [Генерим забубенистую случайную величину](http://rpubs.com/boris_demeshev/3057)
+* [Генерим забубенистую случайную величину](http://rpubs.com/boris_demeshev/3057), [Rmd](https://github.com/bdemeshev/mc201/raw/master/crazy_distribution/crazy_dist.Rmd)-источник.
 * Оцениваем [модель-игрушку](http://rpubs.com/boris_demeshev/3078) (пока не доделано)
 
 ### Лекция 7, 27.11.12
