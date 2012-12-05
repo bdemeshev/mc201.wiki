@@ -10,7 +10,7 @@
 
 ### Лекция 8, 04.12.12
 * [Генерим забубенистую случайную величину](http://rpubs.com/boris_demeshev/3057), [Rmd](https://github.com/bdemeshev/mc201/raw/master/crazy_distribution/crazy_dist.Rmd)-источник.
-* Оцениваем [модель-игрушку](http://rpubs.com/boris_demeshev/3078) (пока не доделано)
+* Оцениваем [модель-игрушку](http://rpubs.com/boris_demeshev/3078) (пока не доделано), [Rmd](https://github.com/bdemeshev/mc201/raw/master/toy_model_1/toy_model_1.Rmd)-источник.
 
 ### Лекция 7, 27.11.12
 * Регулярные цепи, условие баланса
