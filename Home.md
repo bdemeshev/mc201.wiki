@@ -1,6 +1,11 @@
+
+УРА!
+-----
+Мы сделали это!!! Мы встретим Новый Год с чистой совестью! Всем Большое Спасибо!
+
 Расписание
 ----------
-По **вторникам**, с 18:10 до 21:00. Шаболовка, **3316**. Старая титульная [страничка](https://github.com/bdemeshev/mc201/wiki/Home2).
+Старая титульная [страничка](https://github.com/bdemeshev/mc201/wiki/Home2).
 
 Заметки к лекциям
 ---------
@@ -8,9 +13,17 @@
 * [Текущий конспект](https://github.com/bdemeshev/mc201/raw/master/lecture_notes/mc201_notes.pdf)
 * *Прототип* [задачника](https://github.com/bdemeshev/mc201/raw/master/mcmc_problems/mcmc_problems.pdf). Да, [*прототип*](https://www.youtube.com/watch?v=9O_DJM8VHxc) (с).
 
+
+### Лекция 9, 18.12.12
+* Дооценили модель игрушку. Мораль: 
+    * если числа экстремально большие или экстремально маленькие --- переходите к логарифмам
+    * сложные действия разбивайте на несколько простых функций. Так проще найти ошибку. 
+* Оценим [парную регрессию в jags](http://rpubs.com/boris_demeshev/3266)! Исходники: [Rmd](https://github.com/bdemeshev/mc201/raw/master/jags_1/jags_1.Rmd), [jags](https://github.com/bdemeshev/mc201/raw/master/jags_1/simple_regression.jags). 
+
+
 ### Лекция 8, 04.12.12
 * [Генерим забубенистую случайную величину](http://rpubs.com/boris_demeshev/3057), [Rmd](https://github.com/bdemeshev/mc201/raw/master/crazy_distribution/crazy_dist.Rmd)-источник.
-* Оцениваем [модель-игрушку](http://rpubs.com/boris_demeshev/3078) (пока не доделано), [Rmd](https://github.com/bdemeshev/mc201/raw/master/toy_model_1/toy_model_1.Rmd)-источник.
+* Оцениваем [модель-игрушку](http://rpubs.com/boris_demeshev/3078), [Rmd](https://github.com/bdemeshev/mc201/raw/master/toy_model_1/toy_model_1.Rmd)-источник.
 
 ### Лекция 7, 27.11.12
 * Регулярные цепи, условие баланса
