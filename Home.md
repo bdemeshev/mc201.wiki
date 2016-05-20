@@ -107,6 +107,7 @@
 * Теория вероятностей с марковскими цепями, [MAT 135B](http://www.math.ucdavis.edu/~gravner/MAT135B/materials/)
 * Марковские цепи [cos423](http://www.cs.princeton.edu/courses/archive/spring12/cos423/bib/MarkovChains-3.pdf)
 * Grinsted, Snell, [Introduction to probability](http://www.dartmouth.edu/~chance/teaching_aids/books_articles/probability_book/book.html)
+* Steve Bronder, [Bayesian Hierarchical Models](http://www.stevebronder.com/s/BayesRnD72514.pdf)
 
 
 ## Лицензия
